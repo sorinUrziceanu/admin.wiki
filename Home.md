@@ -61,3 +61,9 @@
 .............
 ```
 
+## Run the application ##
+
+- From $PROJECT_HOME\database\flyway-4.1.0 run ``fylway migrate``
+- From $PROJECT_HOME run ``mvn clean install`` and deploy the ``admin.ear`` from ``ear`` module
+- From Browser ``localhost:8080/jsf/index.xhtml`` 
+
