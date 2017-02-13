@@ -11,7 +11,7 @@
 ## Environment configuration ##
 
 - Create database: ``admin -- user: admin -- pass: admin1`` 
-- Add postgreSQL JDBC driver in WildFly: create structure ``\wildfly-10.1.0.Final\modules\system\layers\base\org\postgres\main`` and copy there the file [``postgresql``](https://jdbc.postgresql.org/) and crate the file ``module.xml`` with the following content (by changing the jar name):
+- Add postgreSQL JDBC driver in WildFly: create structure ``\wildfly-10.1.0.Final\modules\system\layers\base\org\postgres\main`` and copy there the file [``postgresql``](https://jdbc.postgresql.org/) and create the file ``module.xml`` with the following content (by changing the jar name):
 
 ```xml
 <module xmlns="urn:jboss:module:1.0" name="org.postgres">
